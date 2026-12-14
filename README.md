@@ -1,3 +1,3 @@
-Add `worker.cpp` as a node to the `src` files of the `robot_localization` package<br />
-- Enables IMU calibration [setting a reference datum] with the help of GPS readings (on ublox/fix)
-- **Constraint:** Need to move in a straight line for the first 15-20 seconds<br />and cover a sufficient distance according to the frequency of GPS readings, their drift and accuracy.
+Access the report on the motor controller [here](apme-2025-ota-technical-innovation-team-averera.pdf)
+
+This received the [Technical Innovation award](https://www.shellecomarathon.com/about/previous-seasons/2025-programme/regional-asia-pacific-and-the-middle-east.html#:~:text=Technical%20Innovation%20Award%20sponsored%20by%20Southwest%20Research%20Institute) at Shell Eco-marathon APME 2025, Qatar.
